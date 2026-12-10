@@ -1,0 +1,1 @@
+Public documentation and synthetic evidence only. Never submit real recordings, private transcripts, credentials or confidential information to issues.

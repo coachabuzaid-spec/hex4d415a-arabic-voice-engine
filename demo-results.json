@@ -1,0 +1,23 @@
+{
+    "version":  "0.1.0-preview",
+    "fixture":  "synthetic tone and text",
+    "audio":  {
+                  "sample_rate":  16000,
+                  "frames":  16000,
+                  "duration":  1.0,
+                  "input_peak":  0.91552734375,
+                  "gain":  0.7732655820899811,
+                  "output_peak":  0.70794677734375,
+                  "sha256":  "9d752ebe08140d9f0a8fb0833f4e8b9bb6642a35885d9f44f422ed17ea9c973f",
+                  "loudness_measured":  false
+              },
+    "transcript":  {
+                       "job_digest":  "dd86bb89afbb5c0c2dfefa3f446589b618f1f743b15ee6673aa2bfe8123cf987",
+                       "word_error_rate":  0.5,
+                       "critical_count":  1,
+                       "state":  "requires_pronunciation_review",
+                       "approved":  false
+                   },
+    "speech_generated":  false,
+    "models_called":  false
+}
