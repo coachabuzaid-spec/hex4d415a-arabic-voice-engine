@@ -1,6 +1,6 @@
 # HEX4D415A | Arabic Voice Engine
 
-**Private evaluation preview — v0.1.0-preview**
+**Private evaluation preview - v0.2.0-preview**
 
 Offline audio preparation and Arabic transcript screening for local narration workflows.
 
@@ -10,7 +10,7 @@ Offline audio preparation and Arabic transcript screening for local narration wo
 | Planned pricing | USD 99 / workstation / specified major version |
 | Proprietary integration | Private |
 | Preview runtime | Python 3.12; standard library only |
-| Evidence | Twelve local integration tests; synthetic audio and text |
+| Evidence | 16 local tests; latest qualification evidence |
 
 ## Verified preview capabilities
 
@@ -32,3 +32,8 @@ Offline audio preparation and Arabic transcript screening for local narration wo
 Actual synthesis and recognition integration, model and voice licensing, dialect and intelligibility evaluation, audio mastering validation, installers, independent security review, final commercial terms and verified payment/delivery remain pending.
 
 No proprietary implementation, personal recordings, voiceprints, weights, credentials or private operational data are distributed here. Planned pricing is not a checkout offer. Public issues are for non-confidential product questions only.
+## Latest qualification: v0.2.0-preview
+
+Measured sample peak, RMS, full-scale sample count and quiet-region heuristics on the 12-second internal procedural soundtrack. Zero full-scale samples; sample peak approximately -11.21 dBFS, RMS -26.40 dBFS. Not LUFS or true peak, no speech-quality approval or TTS.
+
+[Qualification summary](latest-qualification.json). Private release verified; not available for purchase.

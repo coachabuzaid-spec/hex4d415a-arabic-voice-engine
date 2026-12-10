@@ -1,0 +1,8 @@
+{
+    "version":  "v0.2.0-preview",
+    "local_tests_passed":  16,
+    "private_release_verified":  true,
+    "release_assets_digest_verified":  1,
+    "scope":  "Measured sample peak, RMS, full-scale sample count and quiet-region heuristics on the 12-second internal procedural soundtrack. Zero full-scale samples; sample peak approximately -11.21 dBFS, RMS -26.40 dBFS. Not LUFS or true peak, no speech-quality approval or TTS.",
+    "commercial_ready":  false
+}
